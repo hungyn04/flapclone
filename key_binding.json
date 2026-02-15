@@ -1,0 +1,8 @@
+{
+  "flap": ["space", "up_arrow"],
+  "pause": ["escape"],
+  "god_mode": ["g"],
+  "debug_overlay": ["d"],
+  "fullscreen": ["f11"],
+  "randomize_bg": ["r"]
+}

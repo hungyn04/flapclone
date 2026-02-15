@@ -1,0 +1,12 @@
+{
+  "window_width": 360,
+  "window_height": 480,
+  "fullscreen": false,
+  "vsync": false,
+  "fps_limit": 0,
+  "scale_factor": 1,
+  "modified": false,
+  "user_name": "player",
+  "high_score": 0,
+  "speed": 4
+}
